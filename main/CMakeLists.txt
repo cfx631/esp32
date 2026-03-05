@@ -1,0 +1,16 @@
+idf_component_register(SRCS "main.c"
+                            "bsp_board.c"
+                            "./tca9555_driver/tca9555_driver.c"
+                            "./lcd_driver/lcd_driver.c"
+                            "./lvgl_driver/lvgl_driver.c"
+                            "./es8311_driver/es8311_driver.c"
+                            "./es7210_driver/es7210_driver.c"
+                    INCLUDE_DIRS    "."
+                                    "./tca9555_driver"
+                                    "./lcd_driver"
+                                    "./lvgl_driver"
+                                    "./es8311_driver" 
+                                    "./es7210_driver"                              
+                        EMBED_FILES
+                                    "canon.pcm"
+                                    )

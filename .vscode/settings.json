@@ -1,0 +1,27 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "c:\\project\\esp32\\v5.4.3\\esp-idf",
+  "idf.pythonInstallPath": "c:\\project\\esp32\\.espressif\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.toolsPathWin": "c:\\project\\esp32\\.espressif",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "clangd.path": "c:\\project\\esp32\\.espressif\\tools\\esp-clang\\esp-18.1.2_20240912\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\project\\esp32\\esp32_demo\\esp32_ai\\build"
+  ],
+  "files.associations": {
+    "esp_io_expander_tca95xx_16bit.h": "c",
+    "lcd_driver.h": "c",
+    "esp_io_expander.h": "c",
+    "tca9555_driver.h": "c"
+  },
+  "idf.flashType": "UART",
+  "idf.portWin": "COM6",
+  "idf.currentSetup": "c:\\project\\esp32\\v5.4.3\\esp-idf"
+}
