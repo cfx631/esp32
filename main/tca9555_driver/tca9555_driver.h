@@ -1,4 +1,4 @@
-#ifndef __TAC9555_DRIVER_H__
+#ifndef __TCA9555_DRIVER_H__
 #define __TCA9555_DRIVER_H__
 
 #include "bsp_board.h"
