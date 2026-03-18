@@ -258,39 +258,3 @@ void i2s_echo(void *arg)
         }
     }
 }
-
-#if 0
-void i2s_echo(void *args)
-{
-    int *mic_data = malloc(EXAMPLE_RECV_BUF_SIZE);
-    if (!mic_data) {
-        ESP_LOGE(TAG, "[echo] No memory for read data buffer");
-        abort();
-    }
-    esp_err_t ret = ESP_OK;
-    size_t bytes_read = 0;
-    size_t bytes_write = 0;
-    ESP_LOGI(TAG, "[echo] Echo start");
-
-    while (1) {
-        memset(mic_data, 0, EXAMPLE_RECV_BUF_SIZE);
-        /* Read sample data from mic */
-        ret = i2s_channel_read(rx_handle, mic_data, EXAMPLE_RECV_BUF_SIZE, &bytes_read, 1000);
-        if (ret != ESP_OK) {
-            ESP_LOGE(TAG, "[echo] i2s read failed, %s", err_reason[ret == ESP_ERR_TIMEOUT]);
-            abort();
-        }
-        /* Write sample data to earphone */
-        ret = i2s_channel_write(tx_handle, mic_data, EXAMPLE_RECV_BUF_SIZE, &bytes_write, 1000);
-        if (ret != ESP_OK) {
-            ESP_LOGE(TAG, "[echo] i2s write failed, %s", err_reason[ret == ESP_ERR_TIMEOUT]);
-            abort();
-        }
-        if (bytes_read != bytes_write) {
-            ESP_LOGW(TAG, "[echo] %d bytes read but only %d bytes are written", bytes_read, bytes_write);
-        }
-    }
-    vTaskDelete(NULL);
-}
-
-#endif
